@@ -1,0 +1,300 @@
+
+/* Osnovni stilovi za cijeli sajt */
+
+body {
+    background-color: rgb(171, 218, 219);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: rgb(44, 73, 73);
+}
+
+/* Glavni naslovi */
+
+h1 {
+    text-align: center;
+    color: rgb(44, 73, 73);
+    font-size: 300%;
+    margin: 2% auto;
+}
+
+h2 {
+    font-size: 220%;
+    margin: 2% auto;
+    width: 90%;
+}
+
+h3 {
+    font-size: 200%;
+    margin: 2% auto 0.5% auto;
+    width: 90%;
+}
+
+/* Paragrafi */
+
+p {
+    font-size: 200%;
+    margin: 2% auto;
+    width: 90%;
+}
+
+/* Navigacioni meni */
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    background-color: rgb(75, 116, 117);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 120%;
+    padding: 18px 25px;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: rgb(44, 73, 73);
+    transform: scale(1.1);
+}
+
+/* Slike */
+
+img {
+    max-width: 100%;
+}
+
+/* Linkovi */
+
+a {
+    color: rgb(31, 78, 105);
+}
+
+/* Horizontalna linija */
+
+hr {
+    width: 90%;
+    border: 1px solid rgb(100, 145, 145);
+    margin: 35px auto;
+}
+
+/* Glavna slika */
+
+.main-image {
+    width: 40%;
+    display: block;
+    margin: auto;
+}
+
+/* Dodatne informacije */
+
+.additional-info {
+    font-size: 150%;
+    margin-left: 3%;
+}
+
+
+/* Sadržaj stranice */
+
+.contents {
+    width: 90%;
+    margin: 2% auto;
+    font-size: 150%;
+}
+
+.contents h2 {
+    font-size: 150%;
+}
+
+.contents ul {
+    padding-left: 40px;
+}
+
+/* Paragrafi na stranici O temi */
+
+.section-intro {
+    font-size: 200%;
+    margin: 2% auto;
+    width: 90%;
+}
+
+.section-paragraph {
+    font-size: 200%;
+    margin: auto;
+    width: 90%;
+}
+
+.section-ending {
+    font-size: 200%;
+    margin: auto;
+    margin-bottom: 2%;
+    width: 90%;
+}
+
+/* Slike u tekstu */
+
+.float-image {
+    float: right;
+    margin: 1% 1%;
+}
+
+.branches-image {
+    width: 40%;
+}
+
+.plant-image {
+    width: 30%;
+}
+
+.connection-image {
+    width: 100%;
+    max-width: 500px;
+    margin: 2% auto;
+    display: block;
+}
+
+/* Korišćeni izvori */
+
+.sources {
+    font-size: 150%;
+    margin-left: 3%;
+    margin-top: 10%;
+    width: auto;
+}
+
+
+/* Galerija */
+
+.gallery-instruction {
+    text-align: center;
+    font-size: 200%;
+    color: rgb(44, 73, 73);
+    margin-top: 5%;
+}
+
+/* Slike naucnika */
+
+.gallery-image-left {
+    width: 30%;
+    height: 700px;
+    object-fit: cover;
+    margin: 5% 20% 5% 10%;
+}
+
+.gallery-image-right {
+    width: 30%;
+    height: 700px;
+    object-fit: cover;
+    margin: 5% 0% 5% 0%;
+}
+
+
+/* Mapa */
+
+.map-instruction {
+    text-align: center;
+    font-size: 200%;
+    color: rgb(44, 73, 73);
+    margin-top: 5%;
+}
+
+/* Slika sa interaktivnom mapom */
+
+.map-container {
+    text-align: center;
+}
+
+.map-image {
+    width: 800px;
+    height: 800px;
+    margin-bottom: 40px;
+}
+
+
+/* Internet prodavnica */
+
+.shop-intro {
+    text-align: center;
+    font-size: 180%;
+    margin: 3% auto;
+    width: 90%;
+}
+
+.shop-heading {
+    text-align: center;
+    margin: 4% auto;
+}
+
+/* Kartice proizvoda */
+
+.products {
+    text-align: center;
+}
+
+.product-card {
+    display: inline-block;
+    background-color: rgb(210, 235, 235);
+    width: 20%;
+    min-width: 220px;
+    margin: 1%;
+    padding: 15px;
+    border-radius: 12px;
+    
+}
+
+.product-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    font-size: 140%;
+    width: 100%;
+}
+
+.price {
+    font-size: 160%;
+    font-weight: bold;
+}
+
+.buy-button {
+    display: inline-block;
+    background-color: rgb(75, 116, 117);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.buy-button:hover {
+    background-color: rgb(44, 73, 73);
+}
+
+/* Tabela proizvoda */
+
+.product-table {
+    width: 85%;
+    margin: 3% auto;
+    border-collapse: collapse;
+    font-size: 140%;
+}
+
+.product-table th,
+.product-table td {
+    border: 2px solid rgb(75, 116, 117);
+    padding: 15px;
+    text-align: center;
+}
+
+.product-table th {
+    background-color: rgb(75, 116, 117);
+    color: white;
+}
+
+.product-table td:hover {
+    background-color: rgb(130, 190, 190);
+}

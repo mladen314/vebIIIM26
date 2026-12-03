@@ -1,0 +1,154 @@
+body {
+   background-color: rgb(66, 19, 44);
+   margin: 0;
+   font-family: Arial, Helvetica, sans-serif;
+   padding: 0;
+   box-sizing: border-box;
+   width: 100%;
+   overflow-x: hidden;
+}
+
+header {
+    background-color: rgb(91, 26, 61);
+    border-bottom: 1px solid rgb(91, 26, 61);
+}
+
+.navbar {
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.wear-smart a {
+    color: rgb(252, 252, 252);
+    text-decoration:none;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    letter-spacing: 1px;
+    font-weight: 600;
+
+}
+
+.nav-links li a {
+    color: rgb(252, 252, 252);
+    text-decoration: none;
+    font-family: 'Playfair Display' , Georgia, serif ;
+    text-transform: uppercase;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: rgb(37, 8, 24);
+    opacity: 0.5;
+}
+
+.katalog {
+    max-width: 960px;
+    margin: 24px auto;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 18px;
+}
+
+.kartica {
+    background-color: ghostwhite;
+    text-align: center;
+    padding: 16px;
+    border-radius: 8px;
+    min-width: 0;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.kartica img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    display: block;
+
+}
+
+h1 {
+    color: rgb(91, 26, 61);
+    text-decoration: none;
+    font-family: 'Playfair Display' , Georgia, serif ;
+    text-transform: none;
+    font-size: 24px;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    text-align: center; 
+}
+
+.dugme-kupi {
+    display: inline-block;
+    padding: 7px 18px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-family: 'Playfair Display' , Georgia, serif ;
+    color: rgb(91, 26, 61);
+    text-decoration: none;
+}
+
+.kartica .cijena {
+    color: rgb(81, 25, 55);
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: none;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 1.6; 
+}
+
+.tabela {
+    max-width: 820px;
+    margin: 30px auto;
+    padding: 0 16px;
+    overflow-x: auto;
+}
+
+.tabela-velicina {
+    width:100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background-color: rgb(255, 255, 255);
+    font-family: 'Playfair Display' , Georgia, serif ;
+    color: rgb(58, 17, 39);
+    font-size: 20px;
+}
+
+.tabela-velicina tbody tr:hover {
+    background-color: rgb(172, 107, 142);
+
+}
+
+.tabela-velicina tbody td:hover {
+    background-color: rgb(172, 107, 142);
+
+}
+
+.tabela-velicina th {
+    text-align: center;
+}
+
+.tabela-velicina td {
+    text-align: center;
+}

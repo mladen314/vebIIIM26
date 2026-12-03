@@ -1,0 +1,99 @@
+body {
+    background-color: #E8D2B0;
+}
+
+
+.b {
+     color: #E8D2B0;
+    font-size: 60px;
+    width: 400px;
+    position: relative;
+    left: 10px;
+    height: auto;
+    overflow: auto;
+}
+.c {
+     color: #E8D2B0;
+    font-size: 30px;
+    position: relative;
+    left: 20px;
+    width: 400px;
+    height: auto;
+    overflow: auto;
+}
+.c2 {
+    color: #c3b49d;
+    font-size: 30px;
+    position: relative;
+    left: 20px;
+    width: 400px;
+    height: auto;
+    overflow: auto;
+}
+.a {
+    color: #344E41;
+    position: relative;
+    left: 10px;
+    font-size: 30px;
+    width: 750px;
+    height: auto;
+    overflow: auto;
+}
+
+.adeo {
+    background-color: #176B67;
+    
+    padding: 10px;
+}
+.linkdeo {
+    background-color: #D98252;
+    
+    padding: 10px;
+    position: relative;
+    bottom: 40px;
+    left: 10px;
+}
+
+.indexlink {
+    position: relative;
+}
+.otemilink{
+    position: relative;
+    left: 40px;
+}
+.galerijalink {
+    position: relative;
+    left: 70px;
+}
+.mapalink {
+    position: relative;
+    left: 100px;
+}
+.prodavnicalink {
+    position: relative;
+    left: 130px;
+}
+
+
+.galerija {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.slika {
+    padding: 15px;
+    border-radius: 12px;
+}
+.slika h3 {
+    color: #176B67;
+}
+
+.slika p {
+    color: #344E41;
+}
+.slika img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}

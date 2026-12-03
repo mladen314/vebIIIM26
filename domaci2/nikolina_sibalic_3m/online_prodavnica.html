@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online prodavnica - Beč</title>
+    <!-- Povezivanje sa eksternim CSS fajlom -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Beč – Suveniri i specijaliteti</h1>
+        <!-- Jedinstvena navigacija za sve stranice -->
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="o_temi.html">O temi</a>
+            <a href="galerija.html">Galerija</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="online_prodavnica.html" class="aktivna">Online prodavnica</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Katalog suvenira iz Beča</h2>
+        <p>Izaberite neki od prepoznatljivih simbola austrijske prijestonice i ponesite dio Beča sa sobom.</p>
+
+        <!-- Kontejner za kartice proizvoda -->
+        <div class="katalog">
+            
+            <!-- Artikal 1 -->
+            <div class="kartica">
+                <img src="slike/mozart_kugle.jpg" alt="Originalne Mozart kugle">
+                <h3>Originalne Mozart kugle</h3>
+                <p class="opis">Tradicionalne praline od marcipana, pistacija i nugata (pakovanje 200g).</p>
+                <p class="cijena">12,50 €</p>
+                <a href="#kupi" class="dugme-kupi">Kupi</a>
+            </div>
+
+            <!-- Artikal 2 -->
+            <div class="kartica">
+                <img src="slike/sacher_torta.jpg" alt="Originalna Sacher torta">
+                <h3>Bečka Sacher torta</h3>
+                <p class="opis">Čuvena čokoladna torta sa džemom od kajsija u drvenoj poklon kutiji.</p>
+                <p class="cijena">38,00 €</p>
+                <a href="#kupi" class="dugme-kupi">Kupi</a>
+            </div>
+
+            <!-- Artikal 3 -->
+            <div class="kartica">
+                <img src="slike/snjezna_kugla.jpg" alt="Bečka snježna kugla">
+                <h3>Bečka snježna kugla</h3>
+                <p class="opis">Ručno rađena staklena kugla sa minijaturom katedrale Sv. Stefana.</p>
+                <p class="cijena">15,00 €</p>
+                <a href="#kupi" class="dugme-kupi">Kupi</a>
+            </div>
+
+            <!-- Artikal 4 -->
+            <div class="kartica">
+                <img src="slike/klimt_solja.jpg" alt="Porcelanska šolja Gustav Klimt Poljubac">
+                <h3>Šolja „Poljubac“ – G. Klimt</h3>
+                <p class="opis">Porcelanska šolja za bečku kafu sa motivom čuvene slike iz galerije Belvedere.</p>
+                <p class="cijena">18,90 €</p>
+                <a href="#kupi" class="dugme-kupi">Kupi</a>
+            </div>
+
+        </div>
+
+        <!-- Tabela sa :hover efektom (zahtjev iz zadatka) -->
+        <section class="tabela-sekcija">
+            <h2>Cjenovnik dostave i pakovanja</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Zona dostave</th>
+                        <th>Vrijeme isporuke</th>
+                        <th>Standardna dostava</th>
+                        <th>Besplatna dostava</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Austrija</td>
+                        <td>1–2 radna dana</td>
+                        <td>4,90 €</td>
+                        <td>Za narudžbine preko 40 €</td>
+                    </tr>
+                    <tr>
+                        <td>Crna Gora i region</td>
+                        <td>3–5 radnih dana</td>
+                        <td>9,50 €</td>
+                        <td>Za narudžbine preko 70 €</td>
+                    </tr>
+                    <tr>
+                        <td>Ostatak Evrope</td>
+                        <td>3–7 radnih dana</td>
+                        <td>12,00 €</td>
+                        <td>Za narudžbine preko 80 €</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Autor sajta: Nikolina Šibalić | Tema: Beč</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+
+.prodavnica {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 25px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+.artikal {
+    border: 2px solid #b89b55;
+    padding: 15px;
+    text-align: center;
+    background-color: #17243b;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.artikal:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(184, 155, 85, 0.4);
+}
+
+.artikal img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.artikal img:hover {
+    transform: scale(1.1) rotate(3deg);
+}
+
+.artikal p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e0c47a;
+    text-align: center;
+}
+
+.donji {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.donji span {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+.donji button {
+    background-color: #8b2020;
+    color: white;
+    border: 1px solid #c9a95c;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.donji button:hover {
+    transform: scale(1.2);
+    background-color: #c9a95c;
+    color: black;
+}
+
+h1 {
+    border-left: 10px solid #b89b55;
+}
+
+.header {
+    background-color: #171717;
+    border: 2px solid #b89b55;
+}
+
+.naslov {
+    border-left: 20px solid #8b2020;
+    color: #e0c47a;
+}
+
+.navbar div {
+    background-color: #493b27;
+}
+
+.navbar div:hover {
+    background-color: #8b2020;
+}
+
+tr:first-child {
+    background-color: #493b27;
+}
+
+tr:not(:first-child) {
+    background-color: #17243b;
+}
+
+tr:not(:first-child) td:hover {
+    background-color: #b89b55;
+    color: black;
+}
+
+@media (max-width: 1100px) {
+    .prodavnica {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .prodavnica {
+        grid-template-columns: 1fr;
+    }
+
+    .naslov {
+        font-size: 30px;
+    }
+}
